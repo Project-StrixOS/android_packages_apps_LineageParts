@@ -30,7 +30,7 @@ import android.view.ViewConfiguration;
 
 import com.android.internal.os.DeviceKeyHandler;
 
-import lineageos.providers.LineageSettings;
+import strixos.providers.LineageSettings;
 
 import java.util.List;
 import java.util.Map;
