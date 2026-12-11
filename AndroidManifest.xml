@@ -68,7 +68,7 @@
             android:enabled="true"
             android:exported="false">
             <intent-filter>
-                <action android:name="lineageos.intent.action.UPDATE_PREFERENCE" />
+                <action android:name="strixos.intent.action.UPDATE_PREFERENCE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </receiver>
@@ -144,7 +144,7 @@
         <activity-alias
             android:name=".livedisplay.LiveDisplaySettings"
             android:exported="true"
-            android:label="@*lineageos.platform:string/live_display_title"
+            android:label="@*strixos.platform:string/live_display_title"
             android:targetActivity="PartsActivity">
             <intent-filter>
                 <action android:name="com.android.settings.action.IA_SETTINGS" />

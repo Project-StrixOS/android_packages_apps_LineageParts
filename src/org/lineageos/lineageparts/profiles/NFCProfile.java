@@ -18,9 +18,9 @@ import android.os.Process;
 import android.util.Log;
 import android.widget.Toast;
 
-import lineageos.app.Profile;
-import lineageos.app.ProfileManager;
-import lineageos.providers.LineageSettings;
+import strixos.app.Profile;
+import strixos.app.ProfileManager;
+import strixos.providers.LineageSettings;
 
 import org.lineageos.lineageparts.R;
 
