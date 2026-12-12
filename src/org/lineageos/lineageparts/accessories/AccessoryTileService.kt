@@ -25,7 +25,7 @@ import strixos.accessories.DataLinkType
 import strixos.accessories.IAccessoriesCallback
 import strixos.accessories.IAccessory
 import strixos.accessories.IAccessoryCallback
-import lineageos.app.LineageContextConstants
+import strixos.app.LineageContextConstants
 import org.lineageos.lineageparts.utils.GenericUtils
 
 /**
