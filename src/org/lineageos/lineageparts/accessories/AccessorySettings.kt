@@ -17,16 +17,16 @@ import androidx.preference.Preference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.MainSwitchPreference
 import kotlinx.coroutines.launch
-import lineageos.accessories.AccessoriesInterface
-import lineageos.accessories.AccessoryInfo
-import lineageos.accessories.AccessoryStatus
-import lineageos.accessories.AccessoryType
-import lineageos.accessories.BatteryInfo
-import lineageos.accessories.DataLinkInfo
-import lineageos.accessories.DataLinkType
-import lineageos.accessories.IAccessoriesCallback
-import lineageos.accessories.IAccessory
-import lineageos.accessories.IAccessoryCallback
+import strixos.accessories.AccessoriesInterface
+import strixos.accessories.AccessoryInfo
+import strixos.accessories.AccessoryStatus
+import strixos.accessories.AccessoryType
+import strixos.accessories.BatteryInfo
+import strixos.accessories.DataLinkInfo
+import strixos.accessories.DataLinkType
+import strixos.accessories.IAccessoriesCallback
+import strixos.accessories.IAccessory
+import strixos.accessories.IAccessoryCallback
 import org.lineageos.lineageparts.R
 import org.lineageos.lineageparts.SettingsPreferenceFragment
 

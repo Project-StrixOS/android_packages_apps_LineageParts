@@ -5,6 +5,6 @@
 
 package org.lineageos.lineageparts.accessories
 
-import lineageos.accessories.AccessoryType
+import strixos.accessories.AccessoryType
 
 class StylusTileService : AccessoryTileService(AccessoryType.ACTIVE_PEN)

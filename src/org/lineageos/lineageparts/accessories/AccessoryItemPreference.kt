@@ -9,11 +9,11 @@ import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import androidx.preference.Preference
-import lineageos.accessories.AccessoryInfo
-import lineageos.accessories.AccessoryType
-import lineageos.accessories.BatteryInfo
-import lineageos.accessories.IAccessory
-import lineageos.accessories.IAccessoryCallback
+import strixos.accessories.AccessoryInfo
+import strixos.accessories.AccessoryType
+import strixos.accessories.BatteryInfo
+import strixos.accessories.IAccessory
+import strixos.accessories.IAccessoryCallback
 import org.lineageos.lineageparts.R
 
 class AccessoryItemPreference(

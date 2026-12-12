@@ -15,16 +15,16 @@ import android.os.Looper
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import android.util.Log
-import lineageos.accessories.AccessoriesInterface
-import lineageos.accessories.AccessoryInfo
-import lineageos.accessories.AccessoryStatus
-import lineageos.accessories.AccessoryType
-import lineageos.accessories.BatteryInfo
-import lineageos.accessories.DataLinkInfo
-import lineageos.accessories.DataLinkType
-import lineageos.accessories.IAccessoriesCallback
-import lineageos.accessories.IAccessory
-import lineageos.accessories.IAccessoryCallback
+import strixos.accessories.AccessoriesInterface
+import strixos.accessories.AccessoryInfo
+import strixos.accessories.AccessoryStatus
+import strixos.accessories.AccessoryType
+import strixos.accessories.BatteryInfo
+import strixos.accessories.DataLinkInfo
+import strixos.accessories.DataLinkType
+import strixos.accessories.IAccessoriesCallback
+import strixos.accessories.IAccessory
+import strixos.accessories.IAccessoryCallback
 import lineageos.app.LineageContextConstants
 import org.lineageos.lineageparts.utils.GenericUtils
 

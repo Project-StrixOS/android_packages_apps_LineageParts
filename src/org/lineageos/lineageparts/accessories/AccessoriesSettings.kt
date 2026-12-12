@@ -11,9 +11,9 @@ import android.view.View
 import androidx.preference.Preference
 import kotlin.reflect.cast
 import kotlin.reflect.safeCast
-import lineageos.accessories.AccessoriesInterface
-import lineageos.accessories.IAccessoriesCallback
-import lineageos.accessories.IAccessory
+import strixos.accessories.AccessoriesInterface
+import strixos.accessories.IAccessoriesCallback
+import strixos.accessories.IAccessory
 import org.lineageos.lineageparts.PartsActivity
 import org.lineageos.lineageparts.SettingsPreferenceFragment
 import org.lineageos.lineageparts.R

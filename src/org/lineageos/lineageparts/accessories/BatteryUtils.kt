@@ -8,8 +8,8 @@ package org.lineageos.lineageparts.accessories
 import android.content.Context
 import android.util.Log
 import androidx.annotation.DrawableRes
-import lineageos.accessories.BatteryInfo
-import lineageos.accessories.BatteryStatus
+import strixos.accessories.BatteryInfo
+import strixos.accessories.BatteryStatus
 import org.lineageos.lineageparts.R
 
 object BatteryUtils {

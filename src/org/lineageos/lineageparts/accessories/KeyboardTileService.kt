@@ -5,6 +5,6 @@
 
 package org.lineageos.lineageparts.accessories
 
-import lineageos.accessories.AccessoryType
+import strixos.accessories.AccessoryType
 
 class KeyboardTileService : AccessoryTileService(AccessoryType.KEYBOARD)
